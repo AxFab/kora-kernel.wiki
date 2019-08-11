@@ -5,7 +5,7 @@
 ## Unpack sources
 
 The KoraOS distribution is store on a repository with lots of modules. 
-Clone all submodules to build the full distribution.
+Clone all submodules to build the [full distribution](https://github.com/AxFab/koraos).
 
 The submodules are splitted into 5 repositories: kernel, libs, drivers, utils and apps.
 
