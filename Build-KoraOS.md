@@ -16,6 +16,7 @@ You must have i386-kora-gcc and co. in your path.
 The best solution is to re-compile from scratch (see `var/src/cross_gcc.sh`)
 It's faster to download binaries but you might have some configuration issues.
 
+[Download x86_64 tools for i386-kora](https://www.dropbox.com/s/8hoeogmncnrmz0s/kora-i386-tools-x86_64.tar.xz?dl=0)
 ## Run configure script
 
 For all my C project, the configure script is not mandatory and will refused to run in the source folder. However it provide a widly shared interface to save some options which might be required by the Makefile.
