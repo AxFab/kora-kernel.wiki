@@ -2,14 +2,15 @@ Drafts
 
 ------
 
-# Por the kernel on a new arhitecture 
 
- - oot
- - Write sys logs
+# Port the kernel on a new architecture
+
+ - Boot
+ - Write syslog
  - Map available pages
- - Implement cpu save/restore
- - Make IRQs
- -Kernel checks
+ - Cpu save / restore
+ - Make IRQ  works
+ - Kernel check
  - Drivers
 
 # Applications
@@ -22,15 +23,16 @@ Drafts
  - Medias
  - Wordpad
  - Spreadsheet
- - Prezi
+ - Preze
  - File browser
  - Web broswser
+
 
 # Master task
 
  - load drivers
  - Look for /
- -  Selet CHROOT
+ - Select CHROOT
  - Search /etc/.kora-settings
  - Create user/session enries
  - Identify desktop devices group [fb0, kdb, mse]
@@ -40,11 +42,19 @@ Drafts
 
 # Straces
 ```
+[thrd    1] open("bin/logon", 078) = 4
+[thrd    1] fork(0777, 4) = 2
+[thrd    1] mmap(NULL, 8192, -1, 07866) = 0x480000
+[thrd    1] read(0, <unfinished ...>
+[thrd  643] nanosleep({0'08"000.000}, <unfinished ...>
+[thrd  643] <... nanosleep resumed>, {0'08"000.000}) = 0
+[thrd    3] write(2, "Error\n", 6) = 6
 ```
+
 
 # Tasks
 
-rn KoraOS
+# Learn KoraOS
 
  - Krishshell
  - File navigaion
@@ -59,8 +69,8 @@ rn KoraOS
    - Disk and devices
    - Backu and updates
    - Network
- - Hack the syste\m
-    Compil kernel
+ - Hack the system
+    - Compil kernel
     - Devices and drivers
     - Customize dstributions
     - Improve performances
@@ -81,15 +91,13 @@ rn KoraOS
 
  _(CC BY-NC 4.0)_
 
- cloud account
- exttendable syscalls
- fork or not to fork
- video stream, as kernel resx
+ - Cloud account
+ - Extendable syscalls
+ - Fork or not to fork
+ - Video stream, as kernel resx
 
 # Scripts static analyzer
 
- > Tool to analyz headers deps (part of compilor, not found, or priate
-
-
+ > Tool to analyze headers deps (part of compilor, not found, or private
 
 

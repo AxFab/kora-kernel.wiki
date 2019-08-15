@@ -4,7 +4,7 @@
 
 ## Unpack sources
 
-The KoraOS distribution is store on a repository with lots of modules. 
+The KoraOS distribution is store on a repository with lots of modules.
 Clone all submodules to build the [full distribution](https://github.com/AxFab/koraos).
 
 The submodules are splitted into 5 repositories: kernel, libs, drivers, utils and apps.
@@ -17,6 +17,7 @@ The best solution is to re-compile from scratch (see `var/src/cross_gcc.sh`)
 It's faster to download binaries but you might have some configuration issues.
 
 [Download x86_64 tools for i386-kora](https://www.dropbox.com/s/8hoeogmncnrmz0s/kora-i386-tools-x86_64.tar.xz?dl=0)
+
 ## Run configure script
 
 For all my C project, the configure script is not mandatory and will refused to run in the source folder. However it provide a widly shared interface to save some options which might be required by the Makefile.
@@ -48,3 +49,4 @@ To change the products available on the distribution you will need to change som
 ## Run
 
 `qemu-system-i386 -cdrom Kora.iso -serial stdout`
+
