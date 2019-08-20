@@ -13,8 +13,19 @@ Welcome to the koraos wiki!
  - [Hardware layer](Hardware-layer)
  - [System startup](System-startup)
  - [Virtual file system](Virtual-file-system)
- - [Network stack](Network-stavk)
+ - [Network stack](Network-stack)
  - [Graphics](Graphics)
  - Users
  - [Syscalls overview](Syscalls-overview)
+
+
+### Technotes
+
+ - [Fork or Spawn](Fork-or-spawn)
+ - [Video streams](Video-streams)
+
+
+
+
+
 
