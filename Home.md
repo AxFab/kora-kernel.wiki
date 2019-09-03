@@ -3,6 +3,8 @@ Welcome to the koraos wiki!
 ### Contributing
 
  - [Build KoraOS](Build-KoraOS)
+ - [Contribute](Contribute)
+ - [Features](Features)
 
 
 ### Internals

@@ -1,12 +1,16 @@
 
 > ### Contributing
->
+
 > [Build KoraOS](Build-KoraOS)
+
+> [Contribute](Contribute)
+
+> [Features](Features)
 
 ---
 
 > ### Internals
->
+
 > [Kernel utilities](Kernel-utilities)
 >
 > [Memory management](Memory-management)
@@ -28,7 +32,7 @@
 ---
 
 > ### Technotes
->
+
 > [Fork or Spawn](Fork-or-spawn)
 >
 > [Video streams](Video-streams)

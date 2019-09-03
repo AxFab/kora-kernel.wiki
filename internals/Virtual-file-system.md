@@ -19,5 +19,5 @@ We have implemented:
 
 ### Volumes
 
-### Ohers
+### Others 
 

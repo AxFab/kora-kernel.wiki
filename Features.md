@@ -15,7 +15,7 @@
 - **NUMA awareness**: No
 - **Multitasking**: Yes
 - **Real-time support**: No
-- **RTC in UTC**: Yes
+- **RTC in UTC**: Can't be set
 
 ## Security 
 
@@ -36,14 +36,4 @@
 
 ## Drivers 
 
-#### File systems (rw)
 
-FAT, ext2.
-
-#### File systems (ro)
-
-Iso 9660
-
-#### Network protocol 
-
-Ethernet, IP4, UDP
